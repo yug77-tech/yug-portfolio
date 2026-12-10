@@ -3,183 +3,228 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Yug Gothwal – Backend-focused software engineer building practical products with Java, Spring Boot, React, and modern web technologies.">
+  <meta name="description" content="Yug Gothwal – BCA student and software engineer building practical products.">
   <meta name="author" content="Yug Gothwal">
-  <meta name="theme-color" content="#2b45ff">
-  
-  <!-- Open Graph -->
-  <meta property="og:title" content="Yug Gothwal – Software Engineer">
-  <meta property="og:description" content="Backend-focused software engineer building practical products.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yuggothwal.dev">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Yug Gothwal – Software Engineer">
-  <meta name="twitter:description" content="Backend-focused software engineer building practical products.">
-  
   <title>Yug Gothwal – Software Engineer</title>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='80' font-family='Big Shoulders Display' font-weight='900'>Y</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Progress bar -->
-  <div class="bar" id="progressBar" role="progressbar" aria-label="Page scroll progress"></div>
   
-  <!-- Custom cursor -->
-  <div id="cursor" aria-hidden="true"></div>
-  
-  <!-- Logo -->
-  <a class="logo" href="#top" aria-label="Yug Gothwal - Home">YG</a>
-  
-  <!-- Navigation -->
-  <nav id="mainNav" aria-label="Main navigation">
-    <a href="#top" class="nav-link active" data-section="top">Home</a>
-    <a href="#work" class="nav-link" data-section="work">Work</a>
-    <a href="#skills" class="nav-link" data-section="skills">Skills</a>
-    <a href="#journey" class="nav-link" data-section="journey">Journey</a>
-    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
-  </nav>
-  
-  <!-- CTA Button -->
-  <a class="cta-button" href="#contact" data-magnetic>Let's talk</a>
-  
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">YG®</div>
+    <nav class="nav">
+      <a href="#work">work</a>
+      <a href="#about">about</a>
+      <a href="#stack">stack</a>
+    </nav>
+    <div class="actions">
+      <a href="#contact" class="btn-link">let's talk</a>
+      <a href="/assets/resume.pdf" download class="btn-link">resume ↓</a>
+    </div>
+  </header>
+
   <!-- Hero Section -->
-  <section class="hero" id="top">
-    <h1 class="hero-text hero-text--top" id="heroTop" aria-label="Yug"></h1>
-    <h1 class="hero-text hero-text--bottom" id="heroBottom" aria-label="Gothwal"></h1>
-    
-    <div class="hero-location">
-      Noida, India<br>
-      2024 to present
+  <section class="hero">
+    <div class="hero-intro">
+      <p class="hero-label">hi, i'm</p>
+      <h1 class="hero-name">
+        <span class="name-first">Yug</span>
+        <span class="name-last">Gothwal</span>
+      </h1>
+      <div class="hero-badge">
+        <span class="badge-text">SoftwareEngineer</span>
+      </div>
     </div>
-    
-    <!-- Portrait -->
-    <div class="portrait" id="portrait">
-      <svg viewBox="0 0 300 400" aria-label="Yug Gothwal portrait illustration">
-        <rect width="300" height="400" fill="#cfc9ff"/>
-        <circle cx="150" cy="160" r="62" fill="#111114"/>
-        <path d="M40 400c0-90 50-140 110-140s110 50 110 140z" fill="#2b45ff"/>
-        <circle cx="128" cy="158" r="7" fill="#f3f2ee"/>
-        <circle cx="172" cy="158" r="7" fill="#f3f2ee"/>
-        <path d="M128 188q22 16 44 0" stroke="#f3f2ee" stroke-width="5" fill="none" stroke-linecap="round"/>
-      </svg>
+
+    <div class="code-block">
+      <pre><code>class Yug {
+  build() {}
+  learn() {}
+  ship() {}
+}
+
+while(true){
+  notice();
+  build();
+}</code></pre>
     </div>
-    
-    <!-- Rotating badge -->
-    <svg class="badge" viewBox="0 0 130 130" aria-hidden="true">
-      <defs>
-        <path id="circlePath" d="M65 65m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/>
-      </defs>
-      <text>
-        <textPath href="#circlePath">
-          software engineer · backend · java · 
-        </textPath>
-      </text>
-    </svg>
-    
+
+    <div class="hero-stickers">
+      <div class="sticker" data-draggable>
+        <span class="cursor-icon">>_</span>
+      </div>
+      <div class="sticker" data-draggable>
+        <span class="bracket-icon">{ }</span>
+      </div>
+      <div class="sticker file-sticker" data-draggable>
+        <div class="file-icon"></div>
+        <span>A7K2</span>
+      </div>
+    </div>
+
     <p class="hero-tagline">
-      Backend-minded software engineer. I turn practical ideas into products people can use.
+      building products, learning every day.
     </p>
-  </section>
-  
-  <!-- Stats Section -->
-  <section class="stats" aria-label="Key statistics">
-    <div class="stat-item">
-      <strong class="stat-number" data-count="4">0</strong>
-      <span class="stat-label">products built</span>
-    </div>
-    <div class="stat-item">
-      <strong class="stat-number" data-count="1">0</strong>
-      <span class="stat-label">engineering internship</span>
-    </div>
-    <div class="stat-item">
-      <strong class="stat-number" data-count="9.21" data-decimals="2">0</strong>
-      <span class="stat-label">CGPA at Amity</span>
-    </div>
-    <div class="stat-item">
-      <strong class="stat-number" data-count="2024">0</strong>
-      <span class="stat-label">started building</span>
+    <p class="hero-bio">
+      i'm a BCA student at Amity University, into software development, problem-solving and building practical products.
+    </p>
+    <div class="hero-cta">
+      <a href="#work" class="btn-primary">explore my work ↓</a>
+      <a href="/assets/resume.pdf" download class="btn-secondary">download resume</a>
     </div>
   </section>
-  
-  <!-- Marquee Section -->
-  <div class="marquee-wrapper">
-    <div class="marquee" id="marquee"></div>
-  </div>
-  
-  <!-- Story Section -->
-  <section class="story">
-    <p class="story-text" id="storyText">
-      I like understanding how things work, then building a version people can actually use. 
-      Notice it. Understand it. Build it. Ship it. Repeat.
-    </p>
-    <p class="story-subtitle">
-      Four projects so far, one Java internship, and a hackathon team. Here is how they work.
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat-item">
+      <div class="stat-number" data-count="9.15" data-decimals="2">0</div>
+      <div class="stat-label">cgpa</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="4">0</div>
+      <div class="stat-label">+ projects</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="2026">0</div>
+      <div class="stat-label">sih year</div>
+    </div>
+  </section>
+
+  <!-- Short Version -->
+  <section class="short-version">
+    <h2 class="section-heading">/ the short version</h2>
+    <p class="large-text">
+      i notice problems on my own campus, my own phone, my own feed. then i build things for them.
     </p>
   </section>
-  
+
   <!-- Work Section -->
-  <section id="work">
-    <div class="section-header">
-      <h2 class="section-title">Selected work</h2>
-      <p class="section-description">
-        Four products, each built end to end. Click a card to explore the details.
-      </p>
+  <section id="work" class="work">
+    <div class="work-header">
+      <h2 class="section-heading">/ selected work · 2025—now</h2>
+      <p class="section-subheading">a few things, <em>chosen on purpose.</em></p>
     </div>
-    <div class="project-stack" id="projectStack"></div>
+
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all">all</button>
+      <button class="tab" data-filter="product">product</button>
+      <button class="tab" data-filter="campus">campus</button>
+      <button class="tab" data-filter="live">live</button>
+      <button class="tab" data-filter="hackathon">hackathon</button>
+    </div>
+
+    <div class="projects" id="projects"></div>
   </section>
-  
-  <!-- Skills Section -->
-  <section id="skills">
-    <div class="section-header">
-      <h2 class="section-title">What I use</h2>
-      <p class="section-description">
-        Only things I can explain and demonstrate. No percentage bars.
-      </p>
-    </div>
+
+  <!-- What I Do -->
+  <section class="what-i-do">
+    <h2 class="section-heading">/ what i do</h2>
+    <p class="section-subheading">things i'm <em>getting good at.</em></p>
+    
     <div class="skills-grid" id="skillsGrid"></div>
   </section>
-  
-  <!-- Journey Section -->
+
+  <!-- How I Work -->
+  <section class="how-i-work">
+    <h2 class="section-heading">/ how i work</h2>
+    <div class="work-process">
+      <div class="process-step active">01 / 05</div>
+      <div class="process-items" id="processItems">
+        <div class="process-item active">notice</div>
+        <div class="process-item">understand</div>
+        <div class="process-item">build</div>
+        <div class="process-item">ship</div>
+        <div class="process-item">repeat</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
   <section class="journey" id="journey">
-    <h2 class="section-title">The path so far</h2>
+    <h2 class="section-heading">/ journey</h2>
+    <p class="section-subheading">not a résumé. <em>a timeline.</em></p>
     <div class="timeline" id="timeline"></div>
   </section>
-  
-  <!-- Contact Section -->
-  <section class="contact" id="contact">
-    <h2 class="contact-title">Have an idea?<br>Let's build it.</h2>
+
+  <!-- Toolbox -->
+  <section class="toolbox" id="stack">
+    <h2 class="section-heading">/ toolbox</h2>
+    <p class="section-subheading">tools i can <em>actually explain.</em></p>
+    <div class="tools-list" id="toolsList"></div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2 class="section-heading">/ who made this?</h2>
+    <p class="about-intro">oh, hi. i'm <em>yug.</em></p>
     
-    <div class="contact-links">
-      <a href="mailto:yug.gothwal@example.com" class="contact-link" data-magnetic>Email</a>
-      <a href="https://linkedin.com/in/yuggothwal" target="_blank" rel="noopener noreferrer" class="contact-link" data-magnetic>LinkedIn</a>
-      <a href="https://github.com/yuggothwal" target="_blank" rel="noopener noreferrer" class="contact-link" data-magnetic>GitHub</a>
-      <a href="/assets/resume.pdf" download class="contact-link" data-magnetic>Download resume</a>
+    <div class="about-content">
+      <div class="about-portrait">
+        <div class="portrait-frame">
+          <div class="portrait-placeholder">YG</div>
+          <p class="portrait-note">(your photo goes here)</p>
+        </div>
+      </div>
+      
+      <div class="about-text">
+        <p>
+          i'm pursuing my Bachelor of Computer Applications at Amity University, Noida. 
+          i like understanding how things work, then building something useful with it.
+        </p>
+        <p>
+          beyond academics i work on personal projects and team hackathons. i also play 
+          cricket for my university, which taught me more about teamwork than any group project.
+        </p>
+        
+        <div class="about-tags">
+          <span class="tag">cgpa 9.15</span>
+          <span class="tag">SIH 2026 participant</span>
+          <span class="tag">backend-curious</span>
+          <span class="tag">cricket</span>
+        </div>
+      </div>
     </div>
-    
-    <p class="contact-subtitle">
-      Open to internships, collaborations and interesting projects.
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-heading">/ contact</h2>
+    <p class="contact-intro">let's build <em>something.</em></p>
+    <p class="contact-subtext">
+      open to software development opportunities, internships, collaborations and interesting projects.
     </p>
     
-    <div class="watermark" id="watermark" aria-label="Yug Gothwal"></div>
-    
-    <footer class="footer">
-      <span>© 2026 Yug Gothwal</span>
-      <a href="#top">Back to top</a>
-    </footer>
+    <div class="contact-links">
+      <a href="mailto:yug@example.com" class="contact-link">yug@example.com ↗</a>
+      <a href="https://linkedin.com/in/yuggothwal" target="_blank" rel="noopener" class="contact-link">linkedin</a>
+      <a href="https://github.com/yug77-tech" target="_blank" rel="noopener" class="contact-link">github</a>
+      <a href="/assets/resume.pdf" download class="contact-link">resume</a>
+    </div>
   </section>
-  
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p>© 2026 / portfolio</p>
+        <p>bca · amity university noida</p>
+        <p>building since 2024</p>
+      </div>
+      <div class="footer-right">
+        <p>Yug Gothwal</p>
+        <a href="#top" class="back-to-top">↘ back to top</a>
+      </div>
+    </div>
+  </footer>
+
   <script src="js/data.js"></script>
-  <script src="js/animations.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
